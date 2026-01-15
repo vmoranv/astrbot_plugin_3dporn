@@ -1,0 +1,20 @@
+{
+    "proxy": {
+        "description": "代理地址，用于访问目标网站。支持 http/https/socks5 协议",
+        "type": "string",
+        "hint": "例如: http://127.0.0.1:7890 或 socks5://127.0.0.1:1080",
+        "default": ""
+    },
+    "mosaic_level": {
+        "description": "图片打码程度，用于处理返回的缩略图",
+        "type": "string",
+        "options": ["none", "light", "medium", "heavy", "extreme"],
+        "labels": ["无打码", "轻度打码", "中度打码", "重度打码", "极度打码"],
+        "default": "none"
+    },
+    "timeout": {
+        "description": "网络请求超时时间（秒）",
+        "type": "int",
+        "default": 30
+    }
+}
